@@ -80,7 +80,7 @@ Je partage ici mon univers, les compétences que je développe et mon parcours d
 
 ### ✅ Retouche Photo (Photoshop)
 
-**En cours de certification**
+**Certification obtenue**
 
 **Organisme :** La Porte Académie (LPA)
 
