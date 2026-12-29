@@ -66,7 +66,7 @@ Je partage ici mon univers, les compétences que je développe et mon parcours d
 
 ## 🎓 Certifications & formations
 
-### ✅ Monteur vidéo LPA
+### ✅ Monteur vidéo
 
 **Certification obtenue**
 
@@ -78,7 +78,7 @@ Je partage ici mon univers, les compétences que je développe et mon parcours d
 
 [🎬 Découvrir la formation officielle](https://laporteacademie.com/formations/formation-montage-video-2/)
 
-### ⏳ Formation Retouche Photo (Photoshop)
+### ✅ Retouche Photo (Photoshop)
 
 **En cours de certification**
 
